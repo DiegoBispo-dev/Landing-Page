@@ -1,0 +1,237 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+:root {
+    
+    /* Colors */
+    --primary-color: #004AC6;
+    --primary-color-hover: #003ea8;
+    --background-color: #F8F9FF;
+    --color-white: #FFFFFF;
+    --background-secondary-color: #EFF4FF;
+    --text-color: #0B1C30;
+    --text-secondary-smooth-color: #434655;
+    --borderline-color: #c3c6d7;
+
+    /* Font */
+    --font-main: 'Inter';
+    
+    /* Spacing - Measure REM  - Best Acessibility - Respect the user*/
+    --spacing-xs: 0.5rem; /* 8px */
+    --spacing-sm: 1rem;   /* 16px */
+    --spacing-md: 1.5rem; /* 24px */
+    --spacing-lg: 2rem;   /* 32px */
+    --spacing-xl: 3rem;   /* 48px */
+    --spacing-xxl: 6rem;  /* 96px */
+
+    /* Rounded Edges */
+    --border-radius-sm: 0.5rem;
+    --border-radius-md: 0.75rem;
+    --border-radius-lg: 1rem;
+
+
+
+    
+}
+
+body {
+    font-family: var(--font-main);
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+.navbar {
+   /* Fixed position to keep the navbar at the top of the page */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+    background-color: var(--color-white);
+    opacity: 0.85;
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--borderline-color);
+
+}
+
+.navbar-inner {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: var(--spacing-sm) var(--spacing-lg)
+}
+
+.navbar-logo  {
+    font-size: 1.25;
+    font-weight: 800;
+    color: var(--primary-color);
+    text-decoration: none;
+    letter-spacing: -0.03rem;
+}
+
+.navbar-links {
+    display: flex;
+    list-style: none;
+    gap: var(--spacing-lg);
+}
+
+
+.navbar-links a {
+    text-decoration: none;
+    color: var(--text-secondary-smooth-color);
+    font-size: 0.9375rem;
+    font-weight: 550;
+}
+
+.navbar-links a:hover {
+    color: var(--primary-color);
+}
+
+.navbar-botoes {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.navbar-button {
+    background-color: var(--primary-color);
+    border: none;
+    color: var(--color-white);
+    font-size: 0.9375rem;
+    font-weight: 700;
+    padding: 0.8rem 1.25rem;
+    border-radius: var(--border-radius-md);
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.navbar-button:hover {
+    background-color: var(--primary-color-hover);
+    transform: scale(1.05);
+}
+
+.navbar-login-link {
+    text-decoration: none;
+    color: var(--text-secondary-smooth-color);
+    font-weight: 550;
+    font-size: 0.9375rem;
+}
+
+.navbar-login-link:hover {
+    color: var(--primary-color);    
+}
+
+.hero {
+    /* VH = VIEWPORT HEIGHT; 100VH = altura total da janela */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: var(--spacing-lg) var(--spacing-xxl);
+}
+
+.hero-label {
+    display: inline-block;
+    background-color: #0049c638;
+    text-transform: uppercase;
+    color: var(--primary-color);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.12rem;
+    padding: 0.375rem 1rem;
+    border-radius: var(--border-radius-lg);
+    margin-bottom: var(--spacing-lg);
+}
+
+.hero-titulo {
+    /* clamp (mínimo, ideal, máximo) significa:
+    - Nunca menor que "minimo" - em telas pequenas 
+    - Tamanho ideal
+    - Nunca maior que "máximo" - em telas grandes*/
+    font-size: clamp(2.5rem, 5.7rem, 4.5rem);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.03rem;
+    color: var(--text-color);
+    max-width: 56rem;
+    text-align: center;
+    margin-bottom: var(--spacing-md);
+}
+
+.hero-titulo span {
+    color: var(--primary-color);
+}
+
+.hero-subtitulo {
+    font-size: clamp(1rem, 1.875rem, 1.25rem);
+    color: var(--text-secondary-smooth-color);
+    max-width: 42rem;
+    line-height: 1.7;
+    margin-bottom: var(--spacing-xl);
+    text-align: center;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: var(--spacing-sm);
+}
+
+.btn-funcionalidades {
+    background-color: var(--primary-color);
+    border: none;
+    color: var(--color-white);
+    font-size: 0.9375rem;
+    font-weight: 700;
+    padding: 1rem 2rem;
+    border-radius: var(--border-radius-md);
+    cursor: pointer;
+    transition: all 0.15s ease;  
+}
+
+.btn-funcionalidades:hover {
+    background-color: var(--primary-color-hover);
+    transform: scale(1.05);
+}
+
+.btn-saiba-mais {
+    background-color: var(--color-white);
+    border: none;
+    outline: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    font-size: 0.9375rem;
+    font-weight: 700;
+    padding: 1rem 2rem;
+    border-radius: var(--border-radius-md);
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.btn-saiba-mais:hover {
+    transform: scale(1.05);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
